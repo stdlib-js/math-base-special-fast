@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-03)
+## Unreleased (2026-12-14)
 
 <section class="features">
 
@@ -32,9 +32,9 @@
 
 ### Closed Issues
 
-This release closes the following issue:
+A total of 2 issues were closed in this release:
 
-[#11230](https://github.com/stdlib-js/stdlib/issues/11230)
+[#11230](https://github.com/stdlib-js/stdlib/issues/11230), [#16783](https://github.com/stdlib-js/stdlib/issues/16783)
 
 </section>
 
@@ -46,6 +46,9 @@ This release closes the following issue:
 
 <details>
 
+-   [`e5d18df`](https://github.com/stdlib-js/stdlib/commit/e5d18dff3b18cf5cd496aaf9535eababf5d8bf36) - **chore:** fix EditorConfig lint errors [(#16785)](https://github.com/stdlib-js/stdlib/pull/16785) _(by Deepanshu-Mehta)_
+-   [`cf5dbf8`](https://github.com/stdlib-js/stdlib/commit/cf5dbf89209471ed40b975fdd186aa10f43d78ba) - **refactor:** use `constants/float32/nan` in `math/base/special/fast/acoshf` [(#16857)](https://github.com/stdlib-js/stdlib/pull/16857) _(by Kartik)_
+-   [`13f56f9`](https://github.com/stdlib-js/stdlib/commit/13f56f9ebfee2184739d405aa9a9da6a2d497a99) - **chore:** rename files [(#11856)](https://github.com/stdlib-js/stdlib/pull/11856) _(by Philipp Burckhardt)_
 -   [`accef08`](https://github.com/stdlib-js/stdlib/commit/accef08061b43e666ef44d0673cce0ab5db76bf3) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`ee0f8b8`](https://github.com/stdlib-js/stdlib/commit/ee0f8b81c2f2a317660ec9b8296516037cc66e3d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`d175fd6`](https://github.com/stdlib-js/stdlib/commit/d175fd63bd070783ff6c4a2b2b9bf1922e1da687) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
@@ -72,10 +75,12 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 7 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Deepanshu-Mehta
 -   Karan Anand
+-   Kartik
 -   Moh Zaid Khan
 -   Nakul Krishnakumar
 -   Philipp Burckhardt
